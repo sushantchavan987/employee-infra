@@ -1,9 +1,0 @@
-replicaCount: 2
-image:
-  repository: sushantc041/backend
-  tag: "v3"
-  pullPolicy: Always
-service:
-  port: 8080
-env:
-  dbHost: mysql 

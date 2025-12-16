@@ -12,4 +12,4 @@ spec:
   ports:
   - port: {{ .Values.service.port }}
     targetPort: 80
-    nodePort: 30007 # Hardcoded so we know where to look
+    nodePort: 30009 # Hardcoded so we know where to look
