@@ -1,0 +1,5 @@
+mysql:
+  image: mysql:8.0
+  rootPassword: root
+  databaseName: techcorp_db
+  storageSize: 1Gi

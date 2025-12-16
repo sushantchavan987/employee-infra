@@ -1,0 +1,8 @@
+replicaCount: 2
+image:
+  repository: sushantc041/frontend
+  tag: "v3"
+  pullPolicy: Always
+service:
+  type: NodePort
+  port: 80

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend
+spec:
+  selector:
+    app: frontend
+  # TYPE: NodePort
+  # This opens a hole in the Minikube cluster so we can access it from Windows.
+  # This is standard for "On-Premise" or "Local Dev".
+  type: {{ .Values.service.type }}
+  ports:
+  - port: {{ .Values.service.port }}
+    targetPort: 80
+    nodePort: 30007 # Hardcoded so we know where to look
