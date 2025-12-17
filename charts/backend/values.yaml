@@ -1,10 +1,10 @@
 replicaCount: 2
 image:
   repository: sushantc041/backend
-  tag: "v3"
+  tag: "7f8b5e9"
   pullPolicy: Always
 service:
   type: ClusterIP
   port: 8080
 env:
-  dbHost: mysql 
+  dbHost: mysql
